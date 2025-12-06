@@ -1,0 +1,336 @@
+﻿(Logo>  
+ 
+<CRM> <Tools> <Service> <Mart> <Login> 
+ 
+1. ||CRM|| 
+ 
+1.1. Contact 
+1.2. Message 
+1.3. Settings 
+1.4. Campaign 
+1.5. Reports 
+ 
+1.1 >> Contact 
+ 
+
+ Add List ||  Add Contact || Extract Data || Verify Emails || Manage Lists   
+ 
+1.1.1 >> Contact >> Add List 
+ 
+List Name:  
+ 
+<Submit> 
+ 
+Show [ ] records  From [DD/MM/YY] To [DD/MM/YY]    <Search>   
+ 
+ Add List ||  Add Data ||  Remove Data || Verify Emails  || Manage Lists 
+ 
+List Status    Records   Name  Emails   WhatsApp    Mobile  Bounced  Unsubscribed    Action 
+ 
+  [ ] List2          2  2 2  0   0 0     0 <Edit> <Delete> 
+ 
+  [ ] List1      100              98          100 98  98 2     1  <Edit> <Delete> 
+ 
+Showing 1 to 4 records    <Previous> <Page No>  <Next> 
+ 
+1.1.2 >> Contact >> Data Extractor 
+Get business data from various sources and save data to contact lists 
+ 
+
+- Google Maps Keyword (required) 
+- Google My Business Keyword (required) 
+- Web scraping (required) 
+(We can do whatever we are able to do from below) 
+- LinkedIn Keyword 
+- Facebook 
+- Instagram Keyword 
+- Instagram Hashtag 
+- X Keyword 
+- X Followers 
+
+
+
+- X Following 
+- YouTube Keyword 
+- TikTok Keyword 
+
+ 
+1.1.3 >> Contact >> + Add Data 
+ 
+Option 1: Through input form 
+ 
+List  : <Select> 
+Name  :  
+Email  : 
+Mobile  : 
+WhatsApp :     
+ 
+<Submit> 
+ 
+Option 2: Paste TXT  
+For Name and Email only via text 
+
+ 
+Name, Email  
+
+ 
+Name, Email  
+
+ 
+ 
+
+<Submit> 
+ 
+Option 3: Import CSV <Download sample> 
+ 
+List  : <Select> 
+<Select CSV>: [Upload] 
+ 
+<Submit> 
+ 
+ Add List ||  Add Data ||  Remove Data || Verify Emails  || Manage Lists 
+ 
+Show [ ] records  From [DD/MM/YY] To [DD/MM/YY]    <Search>   
+ 
+[ ] List || Sno. || Name || Email || Mobile || WhatsApp || Status   || Action  
+           Unsubscribed <Delete> <Edit> 
+           Bounced 
+           Marked Spam 
+[ ] Sales 1 Rohan rohan@gmail.com  7878787878  <Delete> <Edit> 
+ 
+ 
+Showing 1 to 4 records    <Previous> <Page No>  <Next> 
+ 
+1.1.4. >> Contact >> Remove Data 
+
+
+
+ 
+Select list 
+ 
+ Email or WhatsApp or Mobile 
+ 
+ Email or WhatsApp or Mobile 
+ 
+ 
+<Remove> 
+ 
+Show [ ] records  From [DD/MM/YY] To [DD/MM/YY]    <Search>   
+ 
+ Add List ||  Add Data ||  Remove Data || Verify Emails  || Manage Lists 
+ 
+List Status    Records   Name  Emails   WhatsApp    Mobile  Bounced  Unsubscribed    Action 
+ 
+  [ ] List2          2  2 2  0   0 0     0 <Edit> <Delete> 
+ 
+  [ ] List1      100              98          100 98  98 2     1  <Edit> <Delete> 
+ 
+Showing 1 to 4 records    <Previous> <Page No>  <Next> 
+ 
+1.1.5 >> Contact >> + Verify Emails 
+ 
+<Start> <Stop> <Delete> 
+ 
+Show [ ] records  From [DD/MM/YY] To [DD/MM/YY]    <Search>   
+ 
+ Add List ||  Add Data ||  Remove Data || Verify Emails  || Manage Lists   
+ 
+List Status    Records   Name  Emails   WhatsApp    Mobile  Bounced  Unsubscribed    Action 
+ 
+  [ ] List2          2  2 2  0   0 0     0 <Edit> <Delete> 
+ 
+  [ ] List1      100              98          100 98  98 2     1  <Edit> <Delete> 
+ 
+ 
+Showing 1 to 4 records    <Previous> <Page No>  <Next> 
+ 
+1.1.6 >> Contact >> + Verify Emails -> Results 
+ 
+[ ] List || Sno. || Name || Email || Mobile || WhatsApp || Status   || Action  
+                    Bad/Dead <Delete> <Edit> 
+               Unverified 
+               Valid   
+[ ] Sales 1 Rohan rohan@gmail.com  7878787878 Bad  <Delete> <Edit> 
+
+
+
+ 
+Showing 1 to 4 records    <Previous> <Page No> <Next> 
+ 
+Valid:  102 
+Bad/Dead: 7 
+Unverified: 2 
+------------------------------ 
+Total:  111 
+ 
+1.1.7 >> Contact >> + Manage Lists 
+ 
+() <Merget> () <Remove> () <Duplicate> 
+ 
+1.1.7.1 >> Contact >> + Manage Lists -> Merge  
+ 
+Select two or more lists and merge their records to create a NEW List. 
+Remove the Duplicate records. 
+ 
+1.1.7.2 >> Contact >> + Manage Lists -> Remove 
+ 
+Select two lists and remove merge their records to create a NEW List. 
+Remove the Duplicate records. 
+ 
+1.1.7.3 >> Contact >> + Manage Lists -> Duplicate 
+ 
+Select two lists, find common email, mobile, WhatsApp records. No NEW List. 
+Remove the Duplicate records. 
+ 
+Show [ ] records  From [DD/MM/YY] To [DD/MM/YY]    <Search>   
+ 
+ Add List ||  Add Data ||  Remove Data || Verify Emails  || Manage Lists   
+ 
+List Status    Records   Name  Emails   WhatsApp    Mobile  Bounced  Unsubscribed    Action 
+ 
+  [ ] List2          2  2 2  0   0 0     0 <Edit> <Delete> 
+ 
+  [ ] List1      100              98          100 98  98 2     1  <Edit> <Delete> 
+ 
+ 
+Showing 1 to 4 records    <Previous> <Page No>  <Next> 
+ 
+1.2 >> Message 
+ 
+Show [ ] records  From [DD/MM/YY] To [DD/MM/YY]    <Search>   
+ 
+Email || WhatsApp || SMS  || Call || Social   
+ 
+
+
+
+1.2.1. >> Message >> Template >> Email 
+ 
+<Email>  <Footer>  <WhatsApp> <SMS>    
+ 
+Template name : 
+Subject  : 
+ 
+<HTML source> <HTML view>  <Text> 
+ 
+ 
+ HTML editor 
+ 
+ Use -> Tiptap React 
+ 
+ 
+ 
+ 
+Attachments (multiple):  <Browse and select> <View> X (remove) 
+<Submit> 
+ 
+Variables 
+You {euser} 
+Subscriber {user} 
+Mobile {mobile} 
+WhatsApp {whatsapp} 
+Your Email {email} 
+Date {date} 
+ 
+Sno ||   Type || Subject ||Action  
+1.   Email     Shiva <View> <Edit> <Delete> 
+ 
+1.2.2. >> Message >> Template >> A/B test 
+ 
+Rest of the campaign details will share after that. 
+ 
+Company will create campaigns by adding or uploading “Data” 
+If the receiver replies or click <CTA> it should go to CRM as “Lead” 
+ 
+1.3 >> Settings 
+ 
+1.3.1 >> Settings >> Providers 
+ 
+Campaign <Email> WhatsApp, SMS, Social,  
+ESP <AWS> - Outlook, Gmail, Server 
+Credential <API> - SMTP 
+Security <TSL> SSL 
+Port | 1000  | 
+
+
+
+Login |       | 
+Passkey |    | 
+ 
+1.3.2 >> Sending >> Limit 
+ 
+Campaign <Email> WhatsApp, SMS, Social,  
+ESP <AWS> - Outlook, Gmail, Server 
+Pause |     | seconds between each mail 
+Pause | records | 1 minute after 100 records 
+Max daily sending limit |     | 
+Max total sending limit |      | 
+ 
+1.4 >> Campaign 
+ 
+1.4.1 >> Campaign >> Calls 
+ 
+SP <SIP> Cloud 
+<List> 
+<Task> 
+<Start> 
+  
+Unified  
+CRM >> WhatsApp >> Call >> Email >> SMS >> VVMeet>>Social >> Visit 
+ 
+1.4.2 >> Campaign >> WhatsApp 
+ 
+SP <SIM> API 
+<List> 
+<Task> 
+<Start> 
+Unified CRM >> WhatsApp >> Call >> Email >> SMS >> VVMeet>>Social >> Visit 
+ 
+1.4.3 >> Campaign >> SMS 
+ 
+SP <SIM> API 
+<List> 
+<Task> 
+<Start> 
+Unified CRM >> WhatsApp >> Call >> Email >> SMS >> VVMeet>>Social >> Visit 
+ 
+1.4.4 >> Campaign >> Email 
+ 
+SP <AWS> Gmail, Outlook, Server 
+<List> 
+<Task> 
+<Start> 
+Unified CRM >> WhatsApp >> Call >> Email >> SMS >> VVMeet>>Social >> Visit 
+
+
+
+ 
+1.4.5 >> Campaign >> VVMeet 
+ 
+SP <Meet> Team, Zoom 
+<List> 
+<Task> 
+<Start> 
+Unified CRM >> WhatsApp >> Call >> Email >> SMS >> VVMeet>>Social >> Visit 
+ 
+1.4.6 >> Campaign >> Social  
+ 
+SP <Facebook> Instagram, LinkedIn, Google 
+<List> 
+<Task> 
+<Start> 
+Unified CRM >> WhatsApp >> Call >> Email >> SMS >> VVMeet>>Social >> Visit 
+ 
+1.4.7 >> Campaign >> Visit   
+ 
+Team <Associate> 
+<List> 
+<Task> 
+<Start> 
+Unified CRM >> WhatsApp >> Call >> Email >> SMS >> VVMeet>>Social >> Visit 
+ 
+1.4 >> Reports 
+ 
+My Campaign 
+My Team  
+My
