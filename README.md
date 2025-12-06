@@ -1,16 +1,3 @@
-<title>Google Maps, GMB & Web Data Extraction System – Project Documentation</title>
-<style>
-body { font-family: Arial, sans-serif; line-height: 1.55; padding: 25px; }
-h1, h2, h3, h4 { color: #003366; }
-code { background:#eee; padding:3px 5px; border-radius:4px; }
-table { width:100%; border-collapse:collapse; margin-top:10px; }
-table, th, td { border:1px solid #444; }
-th, td { padding:8px; font-size:14px; }
-pre { background:#111; color:#0f0; padding:12px; border-radius:5px; overflow-x:auto; }
-</style>
-</head>
-<body>
-
 <h1>🏷️ Project Title</h1>
 <h2><b>Unified Google Maps, Google My Business & Web Data Extraction System with BullMQ Queue Processing, Redis, MongoDB, and Node.js (TypeScript)</b></h2>
 
@@ -87,7 +74,7 @@ npx playwright install
 PORT=5000
 REDIS_HOST=localhost
 REDIS_PORT=6379
-MONGO_URI=&quot;mongodb+srv://user:pass@cluster.mongodb.net/saubhtech&quot;
+MONGO_URI=xxxx;
 GOOGLE_MAPS_API_KEY=xxxx
 </pre>
 
