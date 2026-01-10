@@ -1,6 +1,9 @@
 <h1>🏷️ Project Title</h1>
-<h2><b>Unified Google Maps, Google My Business & Web Data Extraction System with BullMQ Queue Processing, Redis, MongoDB, and Node.js (TypeScript)</b></h2>
-
+<h2>Enterprise-Scale Unified Business Intelligence & Lead Mining Engine</h2>
+<p>
+Cloud-native data extraction and business intelligence platform that aggregates and normalizes high-volume lead data from
+Google Maps APIs, Google My Business via Playwright, and arbitrary websites using distributed BullMQ queues, Redis, MongoDB Atlas, and TypeScript.
+</p>
 <hr>
 
 <h1>🧾 Executive Summary</h1>
@@ -61,44 +64,37 @@ A scalable backend system that extracts and normalizes business details like nam
 <hr>
 
 <h1>⚙️ Installation & Setup</h1>
-
 <pre>
 git clone &lt;repo_url&gt;
 cd backend
 npm install
-
-# Install Playwright
 npx playwright install
 
-# Add .env
+# .env
 PORT=5000
 REDIS_HOST=localhost
 REDIS_PORT=6379
-MONGO_URI=xxxx;
+MONGO_URI=mongodb+srv://...
 GOOGLE_MAPS_API_KEY=xxxx
 </pre>
 
-<h3>Start API Server</h3>
-<pre>npm run dev</pre>
-
-<h3>Start Worker</h3>
-<pre>npx ts-node src/queue/extractWorker.ts</pre>
+<pre>
+npm run dev
+npx ts-node src/queue/extractWorker.ts
+</pre>
 
 <hr>
 
 <h1>🔗 API Documentation</h1>
 <table>
-<tr><th>Method</th><th>Endpoint</th><th>Description</th><th>Body</th></tr>
-<tr><td>POST</td><td>/extract/google-maps</td><td>Triggers Google Maps scraping</td><td>{keyword, location, maxResults, listId}</td></tr>
-<tr><td>POST</td><td>/extract/google-my-business</td><td>Triggers GMB Playwright scraping</td><td>{keyword, location, maxResults, listId}</td></tr>
-<tr><td>POST</td><td>/extract/web-scrape</td><td>Triggers generic scraping</td><td>{url, selectors, listId}</td></tr>
+<tr><th>Method</th><th>Endpoint</th><th>Description</th></tr>
+<tr><td>POST</td><td>/extract/google-maps</td><td>Triggers Google Places API extraction</td></tr>
+<tr><td>POST</td><td>/extract/google-my-business</td><td>Triggers Playwright-based GMB scraping</td></tr>
+<tr><td>POST</td><td>/extract/web-scrape</td><td>Triggers generic website extraction</td></tr>
 </table>
 
-<h3>Sample cURL</h3>
 <pre>
-curl -X POST http://localhost:5000/extract/google-maps \
--H "Content-Type: application/json" \
--d "{\"keyword\":\"dentist\",\"location\":\"Bangalore\",\"maxResults\":50,\"listId\":\"LIST123\"}"
+Client → Express API → BullMQ Queue → Worker → MongoDB Atlas
 </pre>
 
 <hr>
@@ -128,63 +124,90 @@ curl -X POST http://localhost:5000/extract/google-maps \
 <hr>
 
 <h1>🚀 Features</h1>
+<p>
+This platform is designed as a full-scale enterprise data intelligence system that transforms raw web signals
+into structured, CRM-ready business entities.
+</p>
 <ul>
-<li>Asynchronous queue-based scraping</li>
-<li>Browser automation + API extraction</li>
-<li>Bulk business lead mining</li>
-<li>Multi-source data normalization</li>
-<li>MongoDB Atlas secured storage</li>
-<li>Auto-retry & fault tolerance</li>
-<li>Production-ready architecture</li>
+<li><b>Multi-Source Data Mining</b> – Simultaneously extracts data from Google Maps API, Google My Business via Playwright, and generic websites.</li>
+<li><b>Distributed Job Processing</b> – Uses BullMQ with Redis to process millions of extraction jobs asynchronously.</li>
+<li><b>High-Volume Lead Generation</b> – Built for bulk keyword, location, and category based business discovery.</li>
+<li><b>Unified Data Model</b> – Normalizes heterogeneous data into a single <code>Place</code> schema.</li>
+<li><b>Fault Tolerance</b> – Automatic retries, job recovery, and dead-letter queues.</li>
+<li><b>Cloud Native</b> – Works on Vercel, Docker, Kubernetes, and serverless platforms.</li>
+<li><b>CRM & Analytics Ready</b> – Outputs structured data for enrichment, scoring, and sales pipelines.</li>
 </ul>
+
+<pre>
+[Raw Web Data]
+        ↓
+[APIs + Browser Automation]
+        ↓
+[Normalized Business Intelligence]
+</pre>
+</section>
 
 <hr>
 
 <h1>🧱 Tech Stack & Architecture</h1>
 
 <table>
-<tr><th>Layer</th><th>Technology</th></tr>
-<tr><td>Language</td><td>Node.js + TypeScript</td></tr>
-<tr><td>Queue</td><td>BullMQ (Redis)</td></tr>
-<tr><td>DB</td><td>MongoDB Atlas + Mongoose</td></tr>
-<tr><td>Scraping</td><td>Google Places API + Playwright</td></tr>
-<tr><td>Server</td><td>Express.js</td></tr>
-<tr><td>Deployment</td><td>Vercel + Atlas Cloud</td></tr>
+<tr><th>Layer</th><th>Technology</th><th>Role</th></tr>
+<tr><td>API Gateway</td><td>Express.js + TypeScript</td><td>Accepts extraction requests</td></tr>
+<tr><td>Queue</td><td>BullMQ + Redis</td><td>Distributed job orchestration</td></tr>
+<tr><td>Scraping</td><td>Google Places API, Playwright</td><td>Data acquisition</td></tr>
+<tr><td>Processing</td><td>Node.js Workers</td><td>Normalization & validation</td></tr>
+<tr><td>Storage</td><td>MongoDB Atlas</td><td>Unified business records</td></tr>
+<tr><td>Cloud</td><td>Vercel, Atlas, Redis Cloud</td><td>Production deployment</td></tr>
 </table>
 
-<h3>📌 ASCII Component Diagram</h3>
 <pre>
-[Client/UI]  --->  [Express API]
-                     |
-                     v
-            +------------------+
-            |  BullMQ Queue    |
-            +------------------+
-                     |
-                     v
-   +-------------------------------------+
-   |        Extraction Worker            |
-   |  Google Maps | GMB | Web Scraping   |
-   +-------------------------------------+
-                     |
-                     v
-               [MongoDB Atlas]
+[Client]
+    ↓
+[Express API]
+    ↓
+[BullMQ Queue] ⇆ [Redis]
+    ↓
+[Distributed Workers]
+    ↓
+[Scraping Engines]
+    ↓
+[MongoDB Atlas]
 </pre>
+</section>
 
 <hr>
 
 <h1>🛠️ Workflow & Implementation</h1>
-<ol>
-<li>Client sends extraction request</li>
-<li>Express validates and pushes job to BullMQ</li>
-<li>Redis stores pending job</li>
-<li>Worker consumes job</li>
-<li>Worker performs Google/API/Web scraping</li>
-<li>Worker normalizes results to unified <code>Place</code> schema</li>
-<li>Worker stores documents in MongoDB</li>
-<li>MongoDB exposes analytics endpoints</li>
-<li>Queue acknowledges job completion</li>
-</ol>
+
+<pre>
+1. User submits keyword + location
+2. Express validates and queues job
+3. Redis stores job metadata
+4. Worker picks job
+5. API / Browser scraping runs
+6. Data normalized to Place schema
+7. MongoDB Atlas stores results
+8. Job status updated
+9. CRM or dashboard consumes data
+</pre>
+
+<pre>
+[User]
+   ↓
+[API Request]
+   ↓
+[Queue]
+   ↓
+[Worker]
+   ↓
+[Scrapers]
+   ↓
+[Normalizer]
+   ↓
+[Database]
+</pre>
+</section>
 
 <hr>
 
@@ -315,27 +338,66 @@ memurai-cli ping
 
 <hr>
 
+<section>
 <h1>🧮 High-Level Architecture</h1>
-<p><i>API → Queue → Worker → Scraper → MongoDB → CRM</i></p>
 
+<pre>
+┌─────────────┐
+│ UI / CRM    │
+└─────┬───────┘
+      ↓
+┌─────────────┐
+│ Express API │
+└─────┬───────┘
+      ↓
+┌─────────────┐
+│ BullMQ      │
+│ Redis       │
+└─────┬───────┘
+      ↓
+┌─────────────────────┐
+│ Distributed Workers │
+└─────┬───────────────┘
+      ↓
+┌─────────────────────┐
+│ Scraping Engines    │
+│ (API + Browser)     │
+└─────┬───────────────┘
+      ↓
+┌─────────────┐
+│ MongoDB     │
+└─────────────┘
+</pre>
+</section>
 <hr>
 
-<h1>🗂️ Folder Structure (Tree)</h1>
+<h1>🗂️ Project Structure</h1>
+
 <pre>
 backend/
 └── src/
     ├── modules/
-    │   └── extract/
-    │       ├── google-maps/
-    │       ├── google-my-business/
-    │       └── web-scraping/
+    │   ├── google-maps/
+    │   ├── google-my-business/
+    │   └── web-scraping/
     ├── queue/
+    │   ├── queue.ts
+    │   └── extractWorker.ts
     ├── database/
-    ├── utils/
+    │   └── place.model.ts
     ├── routes/
+    │   └── extract.routes.ts
+    ├── utils/
     ├── app.ts
     └── server.ts
 </pre>
+
+<p>
+This modular structure allows each extraction engine to evolve independently while sharing
+a common queue, database, and orchestration layer.
+</p>
+
+</section>
 
 <hr>
 
